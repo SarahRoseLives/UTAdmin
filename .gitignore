@@ -1,0 +1,50 @@
+# Flutter
+FlutterApp/.dart_tool/
+FlutterApp/.flutter-plugins
+FlutterApp/.flutter-plugins-dependencies
+FlutterApp/.packages
+FlutterApp/build/
+FlutterApp/.idea/
+FlutterApp/*.iml
+FlutterApp/.metadata
+
+# Android
+FlutterApp/android/.gradle/
+FlutterApp/android/app/build/
+FlutterApp/android/local.properties
+FlutterApp/android/.idea/
+FlutterApp/android/captures/
+FlutterApp/android/gradle-wrapper.jar
+FlutterApp/android/gradlew
+FlutterApp/android/gradlew.bat
+
+# iOS
+FlutterApp/ios/Pods/
+FlutterApp/ios/.symlinks/
+FlutterApp/ios/Flutter/Flutter.framework
+FlutterApp/ios/Flutter/Flutter.podspec
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
